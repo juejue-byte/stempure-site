@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Support — StemPure</title>
+  <title>Support — Unvoice</title>
   <style>
     :root { --bg:#f7f6f3; --card:#ffffff; --fg:#18181b; --muted:#52525b; --accent:#e0523a; --border:#e4e4e7; }
     @media (prefers-color-scheme: dark) {
@@ -21,14 +21,14 @@
 </head>
 <body>
   <main class="wrap">
-    <h1>StemPure Support</h1>
+    <h1>Unvoice Support</h1>
     <p style="color:var(--muted);">Questions about vocal separation, offline model storage, or subscriptions? Send us a message below.</p>
 
     <section id="contact" class="card">
       <form id="support-form" action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="22474bc3-3b7b-4eb6-ac8c-f58f72166434" />
-        <input type="hidden" name="from_name" value="StemPure Support" />
-        <input type="hidden" name="app" value="StemPure (iOS)" />
+        <input type="hidden" name="from_name" value="Unvoice Support" />
+        <input type="hidden" name="app" value="Unvoice (iOS)" />
         <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
 
         <label for="email">Your Email</label>
@@ -53,7 +53,7 @@
       </form>
     </section>
 
-    <p style="margin-top:28px;"><a href="index.html">&larr; Back to StemPure</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
+    <p style="margin-top:28px;"><a href="index.html">&larr; Back to Unvoice</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
   </main>
 
   <script>
@@ -65,7 +65,7 @@
       const data = new FormData(form);
       const topic = data.get("topic") || "Support";
       const summary = data.get("summary") || "Inquiry";
-      data.set("subject", `[StemPure] ${topic}: ${summary}`);
+      data.set("subject", `[Unvoice] ${topic}: ${summary}`);
       try {
         const res = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
