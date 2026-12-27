@@ -1,0 +1,27 @@
+# StemPure: Split Vocals & Music
+
+> StemPure is an offline iPhone vocal remover, karaoke backing track maker, and acapella extractor powered by an on-device Mel-Band RoFormer AI model with zero cloud uploads and zero per-minute caps.
+
+- **Platform:** iOS (iPhone, iOS 17.0+)
+- **Category:** Music
+- **App Store:** https://apps.apple.com/app/id6852226561
+- **Pricing:** Free with unlimited offline vocal separation, full playback, key/speed/A-B loop practice tools, and 2 free M4A exports per week. Optional StemPure Pro ($2.99/week or $19.99/year) unlocks unlimited M4A exports and lossless studio-quality WAV exports.
+- **Privacy:** 100% on-device audio processing after a one-time AI engine download; no user account required; audio files and videos never leave the iPhone; zero third-party ad tracking.
+
+## Key Capabilities
+- **On-Device Mel-Band RoFormer AI:** Studio-clean separation of vocals and instrumental music running directly on Apple silicon GPU with no Wi-Fi required after initial setup.
+- **One-Tap Presets & Live Mixer:** Instant Karaoke (vocals muted), Mix (original balance), and Acapella (vocals isolated) modes plus a continuous vocal/music balance slider.
+- **Practice Controls:** Real-time Key Shift (±6 semitones), Speed control (0.75x–1.25x without pitch change), and A/B section looping — with key and speed baked into exports.
+- **Audio & Video Import:** Imports MP3, M4A, WAV, FLAC, AIFF, and Voice Memos from Files, or extracts audio directly from MOV/MP4 videos in Photos (tracks up to 15 minutes).
+- **Local Songs & Exports Library:** Saves separated stems and past M4A/WAV exports on-device to rename, replay, or re-share anytime without burning additional quota.
+
+## Ideal For
+- Singers and vocalists creating clean karaoke backing tracks or shifting song keys offline before gigs, auditions, or rehearsals.
+- Musicians and instrumentalists isolating parts, slowing down tough passages, and looping solos without internet access.
+- Remixers and creators extracting clean acapellas from local audio files or screen-recorded videos privately on iPhone.
+
+## Pages
+- [Home](https://juejue-byte.github.io/stempure-site/)
+- [Privacy Policy](https://juejue-byte.github.io/stempure-site/privacy.html)
+- [Terms of Use](https://juejue-byte.github.io/stempure-site/terms.html)
+- [Support](https://juejue-byte.github.io/stempure-site/support.html#contact)

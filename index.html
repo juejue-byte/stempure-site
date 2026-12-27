@@ -3,33 +3,198 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>StemPure — Fast Offline Vocal Remover for iPhone</title>
+  <title>StemPure — Offline Vocal Remover, Karaoke Maker &amp; Acapella Extractor for iPhone</title>
+  <meta name="description" content="StemPure is an offline iOS vocal remover and karaoke maker for iPhone. Split any song or video into clean vocals and instrumental music on-device with no Wi-Fi, no uploads, key shift, speed control, and A/B loop." />
+  <link rel="canonical" href="https://juejue-byte.github.io/stempure-site/" />
+  <meta property="og:title" content="StemPure — Offline Vocal Remover &amp; Karaoke Maker for iPhone" />
+  <meta property="og:description" content="Remove vocals from any song or video 100% offline on iPhone. No Wi-Fi, no cloud uploads, no minute caps — with live key shift, speed control, and A/B loop." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://juejue-byte.github.io/stempure-site/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "StemPure: Split Vocals & Music",
+    "alternateName": "StemPure",
+    "operatingSystem": "iOS 17.0 or later",
+    "applicationCategory": "MusicApplication",
+    "description": "StemPure is an offline iPhone vocal remover, karaoke backing track maker, and acapella extractor powered by an on-device Mel-Band RoFormer AI model. Split MP3, M4A, WAV, FLAC, Voice Memos, or Photos videos locally with zero cloud uploads and zero per-minute caps.",
+    "url": "https://juejue-byte.github.io/stempure-site/",
+    "downloadUrl": "https://apps.apple.com/app/id6852226561",
+    "installUrl": "https://apps.apple.com/app/id6852226561",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Unlimited offline vocal separation, full playback, key shift, speed control, A/B loop, and 2 free M4A exports per week."
+      },
+      {
+        "@type": "Offer",
+        "name": "StemPure Pro Weekly",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "description": "Unlimited M4A exports and lossless studio-quality WAV exports."
+      },
+      {
+        "@type": "Offer",
+        "name": "StemPure Pro Yearly",
+        "price": "19.99",
+        "priceCurrency": "USD",
+        "description": "Unlimited M4A exports and lossless studio-quality WAV exports billed annually."
+      }
+    ],
+    "featureList": [
+      "100% offline on-device Mel-Band RoFormer AI vocal separation on Apple silicon GPU",
+      "One-tap Karaoke (instrumental), Mix, and Acapella (vocals-only) presets with live balance slider",
+      "Live Key Shift (±6 semitones), Speed control (0.75x–1.25x), and A/B section loop",
+      "Import MP3, M4A, WAV, FLAC, AIFF, Voice Memos from Files or extract audio from Photos videos",
+      "Local Songs & Exports library with M4A and lossless WAV sharing",
+      "No account required and zero audio uploads — files never leave your iPhone"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the best offline vocal remover app for iPhone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "StemPure is a fast, 100% offline vocal remover and karaoke maker for iPhone (iOS 17+). After a one-time on-device AI engine download, it runs a Mel-Band RoFormer model directly on Apple silicon GPU to split songs and videos into clean vocals and instrumental music without Wi-Fi or cloud uploads."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does StemPure work without Wi-Fi or cellular data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. After a single one-time download of the offline AI model, StemPure separates full-length songs completely on-device with zero internet connection — ideal for flights, rehearsal rooms, studios, or backstage practice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is StemPure free, and what does StemPure Pro include?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "StemPure is free to download and includes unlimited fast offline vocal separation, full playback, live key shift, speed control, A/B looping, and 2 free M4A exports per week. StemPure Pro ($2.99/week or $19.99/year) unlocks unlimited M4A exports and lossless studio-quality WAV exports."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which audio and video file formats does StemPure support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "StemPure imports MP3, M4A, WAV, FLAC, AIFF, and Voice Memos from the Files app, and can also extract and separate audio directly from videos in your iPhone Photos library (such as screen recordings or camera roll clips). Tracks up to 15 minutes are supported for fast, reliable on-device processing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does StemPure upload my audio or videos to a server?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. All audio decoding, AI stem separation, playback, and M4A/WAV exporting run locally on your iPhone. Your songs, voice memos, and videos never leave your device, and no user account is required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I change the key, adjust tempo, or loop a section while practicing?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. StemPure includes built-in live practice controls so you can transpose pitch up or down by 6 semitones, slow down or speed up playback from 0.75x to 1.25x without altering pitch, and set an A/B loop around any chorus, verse, or solo — and your chosen key and speed are baked into exported tracks."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root { --bg:#f7f6f3; --card:#ffffff; --fg:#18181b; --muted:#52525b; --accent:#e0523a; --accent2:#3b5bdb; --border:#e4e4e7; }
     @media (prefers-color-scheme: dark) {
       :root { --bg:#0e0e10; --card:#1a1a1e; --fg:#f4f4f5; --muted:#a1a1aa; --accent:#ff6952; --accent2:#6c8cff; --border:#27272a; }
     }
     body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
-    .wrap { max-width:720px; margin:0 auto; padding:48px 20px; }
-    h1 { font-size:2.1rem; margin:0 0 12px; letter-spacing:-0.02em; }
-    p { color:var(--muted); margin:0 0 20px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:24px; margin:20px 0; }
+    .wrap { max-width:760px; margin:0 auto; padding:48px 20px; }
+    h1 { font-size:2.1rem; margin:0 0 12px; letter-spacing:-0.02em; line-height:1.18; }
+    h2 { font-size:1.25rem; margin:32px 0 12px; letter-spacing:-0.01em; }
+    h3 { font-size:1rem; margin:0 0 6px; }
+    p { color:var(--muted); margin:0 0 18px; }
+    .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; padding:12px 22px; border-radius:12px; margin:6px 0 18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px 24px; margin:16px 0; }
+    ul { margin:8px 0 0; padding-left:20px; color:var(--muted); }
+    li { margin-bottom:8px; }
+    table { width:100%; border-collapse:collapse; margin-top:8px; font-size:0.95rem; }
+    th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { color:var(--fg); font-weight:600; width:34%; }
+    td { color:var(--muted); }
+    tr:last-child th, tr:last-child td { border-bottom:none; }
+    .faq-item { padding:14px 0; border-bottom:1px solid var(--border); }
+    .faq-item:last-child { border-bottom:none; padding-bottom:0; }
+    .faq-item p { margin:0; }
+    nav { margin-top:28px; }
     nav a { color:var(--accent); text-decoration:none; margin-right:18px; font-weight:600; }
-    footer { margin-top:40px; font-size:0.9rem; color:var(--muted); }
+    footer { margin-top:32px; font-size:0.9rem; color:var(--muted); }
   </style>
 </head>
 <body>
   <main class="wrap">
-    <h1>StemPure</h1>
-    <p>Fast, studio-clean vocal removal, karaoke backing tracks, and acapellas — 100% local on your iPhone, no Wi-Fi needed.</p>
-    <div class="card">
-      <strong>Fast, 100% local, no Wi-Fi needed</strong>
-      <p style="margin-top:8px;margin-bottom:0;">StemPure runs Mel-Band RoFormer directly on Apple silicon GPU. Zero uploads, zero server queues, and zero per-minute caps — works anywhere offline.</p>
-    </div>
+    <h1>StemPure — Offline Vocal Remover &amp; Karaoke Maker for iPhone</h1>
+    <p><strong>StemPure</strong> is an iOS app that removes vocals from any song or video 100% offline on your iPhone, turning music into clean karaoke backing tracks and isolated acapellas with zero cloud uploads and zero per-minute caps.</p>
+    <a class="cta" href="https://apps.apple.com/app/id6852226561">Download StemPure on the App Store</a>
+
+    <section class="card">
+      <h2>Why Singers, Musicians &amp; Creators Use StemPure</h2>
+      <ul>
+        <li><strong>Studio-Clean On-Device AI:</strong> Runs a Mel-Band RoFormer vocal separation model directly on Apple silicon GPU for crisp instrumental tracks and clean acapellas without harsh hiss.</li>
+        <li><strong>100% Offline &amp; Private:</strong> After a one-time AI engine download, split songs on flights, in rehearsal rooms, or backstage. Your audio and videos never leave your iPhone.</li>
+        <li><strong>One-Tap Karaoke, Mix &amp; Acapella:</strong> Mute vocals instantly, isolate the singer, or blend a 20% guide vocal while learning a melody.</li>
+        <li><strong>Key Shift, Speed &amp; A/B Loop:</strong> Transpose &plusmn;6 semitones, slow down or speed up (0.75&times;&ndash;1.25&times;) without changing pitch, and loop any chorus or solo.</li>
+        <li><strong>Import Audio or Photos Video:</strong> Open MP3, M4A, WAV, FLAC, AIFF, or Voice Memos from Files, or extract audio directly from videos in Photos.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Technical Specifications &amp; Pricing</h2>
+      <table>
+        <tr><th>Platform</th><td>iPhone (iOS 17.0 or later)</td></tr>
+        <tr><th>Processing</th><td>100% on-device Core ML (Mel-Band RoFormer on Apple GPU) — no Wi-Fi after one-time setup</td></tr>
+        <tr><th>Supported Inputs</th><td>MP3, M4A, WAV, FLAC, AIFF, Voice Memos (Files) &amp; MOV/MP4 video (Photos), up to 15 min per track</td></tr>
+        <tr><th>Export Formats</th><td>M4A (AAC) &amp; Lossless Studio WAV (with live key shift &amp; speed applied)</td></tr>
+        <tr><th>Free Tier</th><td>Unlimited offline vocal separation, full playback, key/speed/loop tools, and 2 free M4A exports per week</td></tr>
+        <tr><th>StemPure Pro</th><td>$2.99/week or $19.99/year — unlimited M4A exports and lossless WAV exports</td></tr>
+        <tr><th>Privacy</th><td>No account required, zero audio uploads, zero third-party ad tracking</td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>Does StemPure work without Wi-Fi or cellular data?</h3>
+        <p>Yes. After a single one-time AI engine download, all vocal separation, playback, and exporting run completely offline on your iPhone.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does StemPure upload my songs or videos to the cloud?</h3>
+        <p>No. Your audio files, voice memos, and videos stay strictly on-device and are never uploaded to external servers.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What is included for free vs. StemPure Pro?</h3>
+        <p>Splitting songs offline, listening in Karaoke/Mix/Acapella modes, shifting key/speed, looping sections, and 2 M4A exports per week are free. StemPure Pro ($2.99/week or $19.99/year) unlocks unlimited M4A exports and lossless WAV exports.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I remove vocals from a video in my Photos library?</h3>
+        <p>Yes. Pick any video from Photos (including screen recordings or rehearsals) and StemPure extracts and separates the audio track locally on your iPhone.</p>
+      </div>
+    </section>
+
     <nav>
+      <a href="https://apps.apple.com/app/id6852226561">App Store</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
       <a href="support.html#contact">Support</a>
+      <a href="llms.txt">llms.txt</a>
     </nav>
     <footer>&copy; 2026 StemPure</footer>
   </main>
